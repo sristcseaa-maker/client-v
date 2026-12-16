@@ -1,0 +1,22 @@
+{
+  "name": "wedding-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "check": "node --env-file=.env scripts/check.mjs",
+    "google-base64": "node scripts/google-base64.mjs"
+  },
+  "dependencies": {
+    "google-auth-library": "^9.14.0",
+    "mongodb": "^6.10.0"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
